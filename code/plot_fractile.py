@@ -46,7 +46,7 @@ def extract_percentile(df):
 
 
 
-GMi = 0.13
+GMi = 0.32
 id_GM = generate_id_list([GMi])[0]
 dirnm="./out/"
 
