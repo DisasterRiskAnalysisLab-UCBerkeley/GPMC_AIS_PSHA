@@ -64,13 +64,13 @@ The authors also acknowledge Kurt Walter Soncco Sinchi (UC Berkeley) for providi
 
 ## License and Intellectual Property
 
-The source code is publicly available under the University of California software license included in this repository, which permits use, modification, and redistribution for educational, research, and nonprofit purposes, subject to its terms.
+This software is released under the BSD 3-Clause License, permitting academic and commercial use, modification, and redistribution, subject to the terms of the license.
 
 A patent application related to the methodology was disclosed in the original publication. However, the authors do not intend to pursue the application further.
 
-The authors encourage the research community to use, evaluate, and build upon the methodology.
+The authors encourage the research community and industry practitioners to use, evaluate, and build upon the methodology.
 
-See the [LICENSE](LICENSE) file for the applicable software licensing terms.
+See the [LICENSE](LICENSE) file for additional details.
 
 ## Maintenance Status
 
