@@ -78,7 +78,7 @@ This repository contains research software associated with the 2026 publication.
 
 ## Citation
 
-If you use this code or methodology in your research, please cite:
+If you use, modify, or build upon this software or methodology in your research, please cite the associated publication.
 
 Houng, S. E., Ceferino, L., & Abrahamson, N. (2026).
 Fast Propagation of Epistemic Uncertainty in Seismic Hazard via Adaptive Importance Sampling.
